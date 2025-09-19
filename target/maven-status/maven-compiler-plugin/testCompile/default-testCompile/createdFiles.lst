@@ -1,0 +1,7 @@
+PageObject\LoginPage.class
+PageObject\FragrancePage.class
+TestRunner\Run.class
+PageObject\ApparelPage.class
+PageObject\MakeupPage.class
+TestRunner\FailedRun.class
+StepDefinition\StepDef.class
